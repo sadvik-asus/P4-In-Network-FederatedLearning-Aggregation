@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  p4-fl-env:
+    build: .
+    container_name: p4_fl_aggregator_container
+    privileged: true
+    volumes:
+      - .:/app
+    stdin_open: true # docker run -i
+    tty: true        # docker run -t
+    networks:
+      - mininet-net
+
+networks:
+  mininet-net:
+    driver: bridge

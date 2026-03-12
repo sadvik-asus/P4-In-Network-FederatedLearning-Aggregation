@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Mininet/P4
+*.pcap
+*.log
+log/
+pcap/
+
+# Editor/OS
+.vscode/
+.DS_Store
+Thumbs.db
